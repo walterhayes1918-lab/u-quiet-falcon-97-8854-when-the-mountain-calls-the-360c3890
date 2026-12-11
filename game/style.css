@@ -1,0 +1,30 @@
+/* Flexoki dark: Black #100F0F base, Paper #FFFCF0 text, 400-step hues. */
+*{box-sizing:border-box}body{margin:0;background:#100F0F;color:#CECDC3;
+ font-family:ui-monospace,'DejaVu Sans Mono',Menlo,Consolas,monospace}
+#title{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:20px}
+#title .art{color:#879A39;font-size:20px;line-height:1.15;margin:0}
+#title h1{color:#FFFCF0;letter-spacing:4px;margin:8px 0 0;font-size:38px}
+#title .sub{color:#D0A215;margin:0}
+#title .rule{color:#3AA99F;font-size:17px;line-height:1.5}
+#title .start{color:#DA702C;font-weight:bold;font-size:18px}
+.credit{color:#6F6E69;font-size:12px}
+#game{flex-direction:column;min-height:100vh;padding:14px 18px}
+header{display:flex;justify-content:space-between;border-bottom:1px solid #343331;padding-bottom:8px}
+.logo{color:#FFFCF0;font-weight:bold;letter-spacing:2px}.tag{color:#6F6E69}
+main{display:flex;gap:18px;padding-top:12px;align-items:flex-start}
+#map{font-size:21px;line-height:1.18;margin:0;background:#1C1B1A;border:1px solid #343331;
+ border-radius:8px;padding:12px 14px;letter-spacing:2px}
+#map .player{font-weight:bold;background:#403E3C;border-radius:3px}
+#map .enemy{font-weight:bold}#map .item{font-weight:bold}
+#map .flash{background:#AF3029}
+#panel{flex:1;font-size:14px;line-height:1.5;display:flex;flex-direction:column;gap:8px;min-width:340px}
+#panel .quest{color:#D0A215;border:1px solid #AD8301;border-radius:8px;padding:9px 11px}
+#panel .quest span{color:#CECDC3}
+#panel .route{color:#3AA99F}#panel .clue{color:#887EC8}
+#panel .warn{color:#DA702C}#panel .got{color:#879A39}#panel .dim{color:#575653}
+#panel .enc{border:1px solid #D14D41;color:#FFFCF0;border-radius:8px;padding:9px 11px;background:#282726}
+#panel .log{color:#B7B5AC;border-top:1px solid #343331;padding-top:8px;min-height:84px}
+#panel .keys{color:#6F6E69;font-size:13px}
+#ending{position:fixed;inset:0;background:rgba(16,15,15,.82);align-items:center;justify-content:center}
+.endcard{background:#1C1B1A;border:1px solid #AD8301;border-radius:12px;padding:28px 36px;max-width:640px;text-align:center}
+.endcard h1{color:#FFFCF0;letter-spacing:2px}

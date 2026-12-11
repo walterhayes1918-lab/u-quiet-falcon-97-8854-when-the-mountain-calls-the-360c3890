@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="title">
+ <pre class="art">             /\
+            /  \              /\
+           / /\ \            /  \
+          / /  \ \    /\    / /\ \
+         / /    \ \  /  \  / /  \ \
+        /_/  @   \_\/_/\_\/_/    \_\
+       . . . ^ ^ ~ ~ T . . &gt; &gt; &gt;</pre>
+ <h1>WHEN THE MOUNTAIN CALLS</h1>
+ <p class="sub">An ASCII roguelike in nine seeded regions</p>
+ <p class="rule">The mountain breathes every 12 turns — and the terrain slides with it.<br>
+ Where you stand, and where you bait beasts to stand, when it breathes<br>decides who gets hurt.</p>
+ <p>One @ adventurer · one quest (relic, curse, or beast) · gear that opens the way<br>
+ a true clue in region 2 · a pass that changes behind you on the way home</p>
+ <p class="keys">Move WASD / arrows · bump to strike · encounter choices 1–4 · X anchor · . wait · R restart</p>
+ <p class="start">Press any key to climb</p>
+ <p class="credit">Original ASCII art &amp; code — no third-party assets. Flexoki palette (Steph Ango, MIT).</p>
+</div>
+<div id="game" style="display:none">
+ <header><span class="logo">/\ WHEN THE MOUNTAIN CALLS</span><span class="tag">nine regions · one quest · the pass changes behind you</span></header>
+ <main><pre id="map"></pre><aside id="panel"></aside></main>
+</div>
+<div id="ending" style="display:none"></div>
+<script type="module" src="src/main.js"></script>
+</body></html>
